@@ -1,12 +1,12 @@
-# SyraVec
+# THE JOINT
 
 An SVG composition editor with AI-assisted layouts. Built with React, TypeScript, Go, and Docker Compose.
 
 Describe a visual idea or arrange objects from the supplied illustration library. The model plans a composition; the editor keeps the original SVG geometry and exports editable vectors.
 
-[Open SyraVec](https://syravec.fanat-sira.art/)
+[Open THE JOINT](https://syravec.fanat-sira.art/)
 
-![SyraVec editor with the original SVG library](docs/images/editor.png)
+![THE JOINT editor with the original SVG library](docs/images/editor.png)
 
 *Canvas, object library, layers, and composition properties. The included examples can be explored without an API key.*
 
@@ -20,7 +20,7 @@ Describe a visual idea or arrange objects from the supplied illustration library
 - **Export SVG:** standalone, editable vectors with separate object groups and unique internal IDs.
 
 <p>
-  <img src="docs/images/mobile.png" alt="SyraVec canvas and Composer on mobile" width="250" />
+  <img src="docs/images/mobile.png" alt="THE JOINT canvas and Composer on mobile" width="250" />
   <img src="docs/images/mobile-inspector.png" alt="Object layers and properties on mobile" width="250" />
 </p>
 
@@ -29,8 +29,8 @@ Describe a visual idea or arrange objects from the supplied illustration library
 Requires Docker Engine with the Compose plugin. Go, Node.js, and SVG preparation tools run inside Docker.
 
 ```bash
-git clone https://github.com/fanat-sira/syravec.git
-cd syravec
+git clone https://github.com/slopheart/slopboard.git
+cd slopboard
 mkdir -p originals
 cp .env.example .env
 ```
